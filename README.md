@@ -1,4 +1,4 @@
-## MediSlot — Clinic Appointment Booking System
+# MediSlot — Clinic Appointment Booking System
 
 **Course:** ITUE301 · Open-Book Practical Examination · CSPIT, CHARUSAT  
 **Student Roll No:** 24IT010 (Set B)
